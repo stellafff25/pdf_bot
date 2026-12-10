@@ -165,7 +165,6 @@ async def generate_and_send_pdf(message: Message, state: FSMContext):
     
     try:
         # --- БЕРЕМ АНИМАЦИЮ ИЗ ЛОКАЛЬНОЙ ПАПКИ ---
-        # Если ваш файл называется иначе, измените "anim.mp4" на ваше название
         msg_status = await message.answer_animation(
             animation=FSInputFile("anim.gif"),
             caption="⏳ Processing images and creating PDF... Please wait a moment."
